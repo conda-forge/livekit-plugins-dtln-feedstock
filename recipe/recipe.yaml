@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.1.7"
+  version: "0.1.8"
 
 package:
   name: livekit-plugins-dtln
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/l/livekit-plugins-dtln/livekit_plugins_dtln-${{ version }}.tar.gz
-  sha256: 03e12b097e7989ffe7a7cf95c359e906131083659bc5652fd34331c18635463f
+  sha256: 2725922ad6b2ba3d1c754e8ae63cdb07c9d8dce37ae701cbbeb89a78d10b70c2
 
 build:
   number: 0
